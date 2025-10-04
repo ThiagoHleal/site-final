@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Thiago</title> <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet"> 
+</head>
+
+<body>
+    <header class=" p-5">
+
+        <nav class="container d-flex justify-content-between align-items-center" >
+            <h1 class="nav-logo m-0 p-0 text-white">ARCTIC MONKEYS</h1> 
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#a-banda">A Banda</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+            <div id="acessibilidade" class="menu-acessibilidade"> 
+                <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao" aria-expanded="true">acessibilidade</button>
+                <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+                    <button id="aumentar-fonte" class="btn btn-primary fw-bold" aria-label="Aumentar o tamanho da fonte">A+</button>
+                    <button id="diminuir-fonte" class="btn btn-primary fw-bold" aria-label="diminuir o tamanho da fonte">A-</button>
+                    <button id="alterna-contraste" class="btn btn-primary fw-bold" aria-label="Alterna o contraste de cores"> <i class="bi bi-shadows"></i></button>         
+                </div>
+            </div>
+        </nav>
+       
+    </header>
+
+
+    <main class="container my-5">
+
+        <section id="inicio" class="my-5">
+            <div class="inicio-fundo d-flex justify-content-between align-items-center">
+                <div class="esquerda-conteudo">
+                    <h2 class="display-4 text-black fst-italic fw-bold"></h2>
+                    <h2 class="display-1 text-black fw-bold">Arctic Monkeys</h2>
+                    <a href="https://open.spotify.com/intl-pt/artist/7Ln80lUS6He07XvHI8qqHH?si=mQP_pywNT9G8VT_-_HFrpQ" target="_blank"
+                        class="btn btn-primary btn-lg botao-inicio fw-semibold">
+                        <i class="bi bi-spotify me-2"></i>Ouvir no Spotify!
+                    </a>
+                </div>
+                <img src="img/505.jpg" alt="Capa do álbum AM da banda Arctic Monkeys" title="Arctic Monkeys - AM" class="img-fluid img-inicio">
+
+              </div>
+        </section>
+
+        <section id="a-banda" class="my-5 pt-6 secao-banda" tabindex="0" aria-label="Seção explicativa sobre a banda Arctic Monkeys">
+            <div class="container d-flex align-items-center ">
+                <div class="col-4 d-flex justify-content-center ">
+                    <img src="img/logo.jpg"rounded-pill" width="273" height="331" loading="lazy" alt="Foto do vocalista Alex Turner">
+                </div>
+                <div class="col-5">
+                    <h2>Quem são os Arctic Monkeys?</h2>
+                    <p class="p-2">Arctic Monkeys é uma
+banda britânica de rock formada em Sheffield em 2002, composta por Alex Turner (vocal/guitarra), Matt Helders (bateria), Jamie Cook (guitarra) e Nick O'Malley (baixo). O grupo ganhou destaque após as canções serem disponibilizadas gratuitamente pela internet, culminando no sucesso estrondoso de seu álbum de estreia, Whatever People Say I Am, That's What I'm Not (2006), que quebrou recordes de venda no Reino Unido. Ao longo de sua carreira, a banda é conhecida por sua sonoridade única, que evoluiu do indie rock para estilos mais complexos e influenciados pelo rock e psicodelismo, com álbuns aclamados como AM (2013) e Tranquility Base Hotel & Casino (2018)
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" tabindex="0" aria-label="Seção de galeria de imagens">
+            <h2 class="text-center pt-5">Galeria</h2>
+            <div class="container p-3 mt-3 fundo-galeria ">
+
+                <div class="row justify-content-md-center">
+                    <div class="col-md-4">
+                        <img src="img/galeria.jpg" alt="Arctic Monkeys em show" class="img-fluid rounded-5" loading="lazy">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="img/galeria 2.jpg" alt="Alex Turner cantando no palco" class="img-fluid rounded-5"
+                            loading="lazy">
+                    </div>
+                </div>
+                <div class="row mt-4  justify-content-md-center">
+                    <div class="col-md-4">
+                        <img src="img/todos.jpg" alt="Membros da banda em foto promocional" class="img-fluid rounded-5" loading="lazy">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="img/banda.jpg" alt="A banda Arctic Monkeys tocando"
+                            class="img-fluid rounded-5" loading="lazy">
+                    </div>
+                </div>
+             </div>
+        </section>
+
+        <section id="contato">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 formulario"> <h2 class="mb-3">Mande uma mensagem</h2>
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu email">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4"
+                                placeholder="Escreva sua mensagem"></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar
+                                mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
+    <script src="script.js"></script>
+  
+</body>
+
+</html>

@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+/* Importando uma fonte para o estilo AM/Retro (Usando Roboto Bold como alternativa para Futura, já que Lemon foi removida) */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap'); 
+
+:root {
+    /* Cores AM: Preto e tons de Azul Escuro/Cinzento */
+    --cor-primaria: #010626; /* Azul Escuro Fundo */
+    --cor-secundaria: #032CA6; /* Azul Vibrante para destaque */
+    --cor-texto-claro: #1b1a1a;
+    --cor-texto-escuro: #000000;
+
+
+    --alto-contraste-fundo: #aa0e0e;
+    --alto-contraste-texto: #0d60cc;
+    --alto-contraste-link: #ffd700;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--cor-texto-claro);
+    color: var(--cor-texto-escuro);
+}
+
+header {
+    background-color: var(--cor-primaria);
+}
+
+.nav-logo {
+    font-family: 'Roboto', sans-serif; /* Fonte para o logo */
+    font-size: 2rem;
+    color: var(--cor-texto-claro) !important;
+}
+
+section {
+    padding-bottom: 5rem;
+}
+
+
+.nav-link {
+    color: var(--cor-texto-claro);
+    font-weight: 600;
+}
+.nav-link:hover {
+    color: var(--cor-secundaria);
+}
+
+
+/* SEÇÃO INÍCIO (Home Hero) */
+.inicio-fundo {
+    /* Fundo escuro, estilo AM */
+    background-color: var(--cor-primaria); 
+    background-size: cover;
+    background-position: center;
+    border-radius: 80px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+/* posicionamento para a imagem à direita */
+.img-inicio {
+    position: absolute;
+    right: 0;
+    top: 18rem;
+    width: 45rem;
+    height: auto;
+    /* Adicionar um filtro ou estilo para a imagem da banda */
+    filter: drop-shadow(0 0 15px rgba(0, 0, 0, 0.7)); 
+}
+
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+
+.botao-inicio {
+    background-color: var(--cor-secundaria); /* Botão de destaque (Spotify) */
+    border-radius: 30px;
+    border: none;
+    width: 18em; /* Aumentado para o texto "Ouvir no Spotify!" */
+    height: 3em;
+    align-content: center;
+}
+.botao-inicio:hover {
+    background-color: #053CFF; /* Tom mais claro de azul */
+}
+
+.display-4 {
+    text-shadow: -5px 5px var(--cor-secundaria);
+}
+.display-1 {
+    font-family: 'Roboto', sans-serif; 
+    text-shadow: -5px 5px var(--cor-secundaria);
+}
+
+
+/* SEÇÃO A BANDA */
+#a-banda {
+    position: relative;
+    padding-top: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    /* Remove os fundos de flor */
+    background: none; 
+}
+
+#a-banda .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+
+h2 {
+    font-family: 'Roboto', sans-serif; /* Fonte AM Style */
+    font-size: 2.5em;
+    font-style: normal;
+    color: var(--cor-secundaria);
+    text-transform: uppercase;
+}
+
+/* SEÇÃO GALERIA */
+#galeria {
+    background-color: #F1EDEF; /* Cinza claro */
+}
+
+.fundo-galeria {
+    /* Remove o fundo de flor */
+    background: none; 
+}
+
+/* SEÇÃO CONTATO */
+#contato {
+    background-color: var(--cor-primaria); /* Fundo escuro */
+    background-size: cover;
+    padding: 4rem 0;
+}
+
+.formulario {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5); /* Sombra clara no fundo escuro */
+    font-weight: bold;
+    color: var(--cor-texto-escuro);
+}
+.formulario h2 {
+    color: var(--cor-secundaria);
+}
+
+.formulario button {
+    background-color: var(--cor-secundaria);
+    border: none;
+    font-weight: bold;
+}
+.formulario button:hover {
+    background-color: #053CFF;
+}
+
+.form-control {
+    background-color: #F1EDEF;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-claro);
+}
+footer i {
+    color: var(--cor-secundaria);
+    font-size: 1.5em;
+    margin: 0 5px;
+}
+
+
+/* ... Seu código CSS anterior do tema Tropicália ... */
+
+/* ======================================================
+SEÇÃO DE ACESSIBILIDADE - SOLUÇÃO FINAL COM !IMPORTANT
+====================================================== */
+
+.menu-acessibilidade{
+    position: fixed;
+    top:2rem;
+    right:20px;
+    z-index: 1000;
+}
+
+.rotacao-botao{
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade{
+    margin-top:10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.opcoes-acessibilidade button{
+    margin-bottom: 5px;
+}
+.apresenta-lista{
+    display: none;
+}
+
+/* ------------------------------------------------ */
+/* REGRAS DE ALTO CONTRASTE (USANDO !IMPORTANT EM TUDO) */
+/* ------------------------------------------------ */
+
+/* 1. CORPO E TEXTO BASE */
+.alto-contraste {
+    background-color: var(--alto-contraste-fundo) !important; /* Preto */
+    color: var(--alto-contraste-texto) !important; /* Branco */
+}
+
+/* 2. FUNDOS DE SEÇÕES (Preto, removendo imagens) */
+.alto-contraste header,
+.alto-contraste footer,
+.alto-contraste .formulario,
+.alto-contraste #galeria,
+.alto-contraste #contato,
+.alto-contraste .inicio-fundo {
+    background-color: var(--alto-contraste-fundo) !important;
+    background-image: none !important; 
+}
+
+/* 3. SEÇÕES COM BACKGROUND POR IMAGEM (Tropicália, Galeria) */
+.alto-contraste #tropicalia,
+.alto-contraste .fundo-galeria {
+    background-image: none !important;
+    background: var(--alto-contraste-fundo) !important;
+}
+
+/* 4. FORÇAR CORES DE TEXTO E TÍTULOS (Branco) */
+.alto-contraste h1,
+.alto-contraste h2,
+.alto-contraste p,
+.alto-contraste label,
+.alto-contraste footer p {
+    color: var(--alto-contraste-texto) !important; /* Força o texto para Branco */
+    text-shadow: none !important; /* Remove text-shadow da cor original */
+}
+
+/* 5. LINKS E ÍCONES (Amarelo) */
+.alto-contraste .nav-link,
+.alto-contraste a,
+.alto-contraste footer i {
+    color: var(--alto-contraste-link) !important; /* Força links para Amarelo */
+}
+
+.alto-contraste .nav-link:hover {
+    color: var(--alto-contraste-texto) !important; /* Branco no hover */
+}
+
+
+/* 6. BOTÕES (Fundo Amarelo, Texto Preto) */
+.alto-contraste .botao-inicio,
+.alto-contraste .formulario button,
+.alto-contraste .btn-primary {
+    background-color: var(--alto-contraste-link) !important;
+    color: var(--alto-contraste-fundo) !important;
+    border: 1px solid var(--alto-contraste-texto) !important;
+}
+
+/* 7. INPUTS DO FORMULÁRIO */
+.alto-contraste .form-control {
+    background-color: var(--alto-contraste-fundo) !important;
+    color: var(--alto-contraste-texto) !important;
+    border: 1px solid var(--alto-contraste-texto) !important;
+}
